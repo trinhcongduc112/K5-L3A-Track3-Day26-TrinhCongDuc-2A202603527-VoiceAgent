@@ -61,14 +61,16 @@ trong log). Mỗi cấu hình hỏi cùng ≥ 5 câu.
 | # | Thay đổi so với baseline | Latency TB (s) | Số lần bị cắt lời | Đúng / tổng | Nhận xét |
 | --- | --- | ---: | ---: | ---: | --- |
 | 0 | Baseline (`.env.example`) | 5,17 | 0 | 5 / 5 | 5 câu lấy từ 3 phiên; câu 2 hỏi sau khi sửa tài liệu; câu 4 không ngừng giữa chừng; số lần cắt lời đếm theo transcript |
-| 1 | `VAD_STOP_SECS=0.6` | chưa đo | chưa đo | chưa đo | Chưa thử |
-| 2 | `VAD_STOP_SECS=1.0` | chưa đo | chưa đo | chưa đo | Chưa thử |
-| 3 | `LLM_MODEL=gpt-4.1` | chưa đo | chưa đo | chưa đo | Chưa thử |
+| 1 | `VAD_STOP_SECS=0.6` | 5,61 | 0 | 4 / 5 | Câu mất hộ chiếu (STT nghe "Lỡ là mất...") bot chỉ nói lệ phí cấp lại, không nhắc trình báo |
+| 2 | `VAD_STOP_SECS=1.0` | 5,05 | 0 | 5 / 5 | STT nghe "hộ chiếu" thành "rượu chiếu" nhưng bot vẫn đúng |
 
-Kết luận cấu hình chốt và trade-off: giữ cấu hình gốc. Mới đo được cấu hình gốc nên chưa so sánh
-được trade-off giữa các cấu hình. Theo số đo từng chặng (18 lượt), LLM (1,76 s) và STT (1,21 s)
-chiếm phần lớn độ trễ, còn chờ VAD chỉ 0,20 s. Dự đoán (chưa đo): tăng `VAD_STOP_SECS` sẽ cộng
-thêm độ trễ, đổi lại câu có thể ít bị cắt thành mảnh hơn.
+Latency là trung bình 5 câu, đo bằng `UserBotLatencyObserver` (phiên `60d93adc` cho 0.6, `84003336`
+cho 1.0). Số lần bị cắt lời đếm theo transcript: không câu nào bị tách hay bị bot chen khi đang hỏi.
+
+Kết luận cấu hình chốt và trade-off: giữ cấu hình gốc (`VAD_STOP_SECS=0.2`). Ba cấu hình chênh nhau
+dưới 0,6 s, nhỏ hơn nhiều so với dao động giữa các lượt (khoảng 3,3 đến 8,6 s), và không cấu hình nào
+bị cắt lời, nên chưa có cơ sở để đổi. Bộ đánh giá 15 câu cũng chạy ở cấu hình gốc. LLM và STT chiếm
+phần lớn độ trễ nên là chỗ đáng tối ưu tiếp. Hạn chế: mỗi cấu hình chỉ 5 câu, chạy một lần.
 
 ## 5. Failure policy
 
