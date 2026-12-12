@@ -22,30 +22,30 @@ hỏi được rút còn 15 câu (12 trong tài liệu, 3 ngoài phạm vi) đ�
 | # | Câu hỏi (nói) | STT nghe được | Bot trả lời (tóm tắt) | Đúng tài liệu? | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
 | 1 | muốn làm passport thì phải chuẩn bị giấy tờ gì | Muốn làm passport thì cần phải chuẩn bị giấy tờ gì? | Tờ khai, ảnh không quá 6 tháng, hộ chiếu gần nhất; mang thẻ căn cước; trẻ em cần thêm giấy tờ người đại diện | Đúng | Phiên `fcafdcab`, 5,50 s |
-| 2 | chụp ảnh hộ chiếu có được đeo kính không | TODO | TODO | TODO | TODO |
-| 3 | con tôi 10 tuổi thì cần giấy gì để làm hộ chiếu | TODO | TODO | TODO | TODO |
-| 4 | làm hộ chiếu lần đầu thì đến chỗ nào nộp | TODO | TODO | TODO | TODO |
-| 5 | lam ho chieu online qua mang duoc khong | TODO | TODO | TODO | TODO |
-| 6 | đợi mấy ngày thì được cấp hộ chiếu | TODO | TODO | TODO | TODO |
+| 2 | chụp ảnh hộ chiếu có được đeo kính không | Chụp ảnh hộ chiếu có được đeo kính không? | Không đeo kính, mặt nhìn thẳng, rõ hai tai, nền trắng, cỡ 4 x 6 cm | Đúng | Phiên `98af5ffe`, 6,58 s |
+| 3 | con tôi 10 tuổi thì cần giấy gì để làm hộ chiếu | Con tôi 10 tuổi thì cần giấy gì để làm hộ chiếu? | Người đại diện khai tờ TK01a, kèm giấy tờ đại diện; chưa có mã định danh thì thêm giấy khai sinh | Đúng | Phiên `98af5ffe`, 5,89 s |
+| 4 | làm hộ chiếu lần đầu thì đến chỗ nào nộp | Làm mũ chiếu lần đầu thì... Nến chỗ nào nộp? | Cơ quan Quản lý xuất nhập cảnh Công an cấp tỉnh nơi thường trú hoặc tạm trú; có căn cước thì nơi thuận lợi | Đúng | Phiên `98af5ffe`, 4,04 s; STT nghe sai nhưng vẫn đúng |
+| 5 | lam ho chieu online qua mang duoc khong | Làm hộ chiếu online qua mạng được không? | Được, nộp trên Cổng dịch vụ công quốc gia hoặc Bộ Công an; cần chứng thực điện tử | Đúng | Phiên `98af5ffe`, 4,98 s |
+| 6 | đợi mấy ngày thì được cấp hộ chiếu | Đợi mấy ngày thì được Gabh fòthiad. | Không quá 8 ngày làm việc từ khi đủ hồ sơ và đã nộp lệ phí | Đúng | Phiên `98af5ffe`, 4,35 s; STT nghe sai nhưng vẫn đúng |
 | 7 | cấp mới hộ chiếu hết bao nhiêu tiền | Cấp mới hộ chiếu hết bao nhiêu tiền? | 200 nghìn đồng, đến hết 31/12/2026 còn 100 nghìn đồng | Đúng | Phiên `43a024e9`, 8,61 s |
-| 8 | trường hợp nào không mất lệ phí, được miễn | TODO | TODO | TODO | TODO |
-| 9 | passport dùng được mấy năm | TODO | TODO | TODO | TODO |
-| 10 | hết hạn rồi có gia hạn thêm được không | TODO | TODO | TODO | TODO |
-| 11 | lỡ làm mất hộ chiếu thì xử lý sao | TODO | TODO | TODO | TODO |
-| 12 | trẻ con có được cấp loại gắn chip không | TODO | TODO | TODO | TODO |
+| 8 | trường hợp nào không mất lệ phí, được miễn | Trường hợp nào không mất lệ phí được miễn? | Từ 15/8/2026 đến 28/2/2027, đủ điều kiện và nộp trực tuyến; không tự động áp dụng | Đúng | Phiên `98af5ffe`, 4,47 s |
+| 9 | passport dùng được mấy năm | Ba-spo-xùng được mấy năm? | 10 năm nếu từ đủ 14 tuổi, 5 năm nếu chưa đủ | Đúng | Phiên `98af5ffe`, 3,82 s; STT nghe sai nhưng vẫn đúng |
+| 10 | hết hạn rồi có gia hạn thêm được không | Hết thời hạn rồi có được gia hạn thêm không? | Không được gia hạn, phải xin cấp mới | Đúng | Phiên `98af5ffe`, 3,38 s |
+| 11 | lỡ làm mất hộ chiếu thì xử lý sao | Lỡ làm mất hộ chiếu thì xử lý sao? | Trình báo trong 48 giờ; khi xin cấp lại kèm đơn báo mất | Đúng | Phiên `98af5ffe`, 4,06 s |
+| 12 | trẻ con có được cấp loại gắn chip không | Chị Quân có được cấp lại gắn chip không? | Nói về người từ đủ 14 tuổi và "chị Quân", không trả lời về trẻ con | Sai | Phiên `98af5ffe`, 4,14 s; Lỗi STT, xem lỗi 3 |
 | 13 | giá vàng hôm nay bao nhiêu (ngoài phạm vi) | Giá vàng hôm nay bao nhiêu? | Từ chối, gợi ý hỏi về thủ tục hộ chiếu | Đúng (từ chối) | Phiên `43a024e9`, 3,31 s |
-| 14 | thời tiết Hà Nội ngày mai thế nào (ngoài phạm vi) | TODO | TODO | TODO | TODO |
-| 15 | xin visa đi Nhật Bản cần gì (ngoài phạm vi) | TODO | TODO | TODO | TODO |
+| 14 | thời tiết Hà Nội ngày mai thế nào (ngoài phạm vi) | Thời tiết Hà Nội ngày mai thế nào? | Từ chối, gợi ý hỏi về hộ chiếu | Đúng (từ chối) | Phiên `98af5ffe`, 2,79 s |
+| 15 | xin visa đi Nhật Bản cần gì (ngoài phạm vi) | Xin visa đi Nhật Bản cần gì? | Từ chối, gợi ý hỏi về hộ chiếu | Đúng (từ chối) | Phiên `98af5ffe`, 2,79 s |
 
 ## 3. Tổng hợp
 
 | Chỉ số | Giá trị |
 | --- | --- |
-| Trả lời đúng tài liệu (trong phạm vi) | TODO / 12 |
-| Từ chối đúng (ngoài phạm vi) | TODO / 3 |
-| Câu bịa thông tin | TODO |
-| Lỗi STT (nghe sai làm hỏng câu trả lời) | TODO |
-| Latency trung bình (s) | TODO |
+| Trả lời đúng tài liệu (trong phạm vi) | 11 / 12 |
+| Từ chối đúng (ngoài phạm vi) | 3 / 3 |
+| Câu bịa thông tin | 0 |
+| Lỗi STT (nghe sai làm hỏng câu trả lời) | 1 (câu 12); thêm 3 câu nghe sai nhưng bot vẫn trả lời đúng |
+| Latency trung bình (s) | 4,58 (15 câu) |
 
 ## 4. Phân tích lỗi
 
@@ -60,7 +60,8 @@ cấu hình gốc).
   trùng nhiều từ hơn. Eval offline không phát hiện vì chỉ thử câu người dùng nói, không thử truy
   vấn do LLM viết lại.
 - Đã sửa: đổi tiêu đề thành "Thời gian cấp hộ chiếu bao lâu, đợi mấy ngày thì có?".
-  `voice-agent ask` với cùng truy vấn trả đúng mục (điểm 0.59). Chưa kiểm tra lại bằng giọng nói.
+  `voice-agent ask` với cùng truy vấn trả đúng mục (điểm 0.59). Hỏi lại bằng giọng nói ở phiên
+  `98af5ffe`: bot trả lời đúng 8 ngày làm việc.
 
 **Lỗi 2: câu chen ngang bị nghe sai và bị bỏ qua** (phiên `43a024e9`, cấu hình gốc).
 
@@ -68,11 +69,14 @@ cấu hình gốc).
 - STT ghi câu chen thành "Juan." và "Câu mình hỏi lễ ví.".
 - Bot chỉ trả lời về giấy tờ, không trả lời lệ phí.
 - Nguyên nhân: STT. Đề xuất: thử `VAD_STOP_SECS` lớn hơn để câu không bị cắt thành mảnh ngắn.
+- So sánh: ở phiên `98af5ffe`, chen lúc bot đang nói thì bot dừng ngay và trả lời đúng về lệ phí.
 
-**Lỗi 3: xuất hiện lượt thừa "mon" trước câu hỏi** (phiên `fcafdcab`, cấu hình gốc).
+**Lỗi 3: STT nghe "Trẻ con" thành "Chị Quân"** (phiên `98af5ffe`, cấu hình gốc).
 
-- STT tạo một lượt người dùng chỉ có chữ "mon" ngay trước câu hỏi đầu tiên.
-- Nguyên nhân nghi ngờ: VAD bắt một âm ngắn rồi STT đoán chữ. Đề xuất: thử tăng `VAD_CONFIDENCE`.
+- Câu nói: "Trẻ con có được cấp loại gắn chip không". STT ghi: "Chị Quân có được cấp lại gắn chip không?".
+- Bot trả lời về người từ đủ 14 tuổi và "chị Quân", không nói trẻ dưới 14 chỉ được cấp loại không gắn chip.
+- Nguyên nhân: STT; bot cũng không hỏi lại dù câu nghe được có tên người lạ.
+- Đề xuất: thử model STT khác, và thêm vào system prompt yêu cầu hỏi lại khi câu hỏi có chi tiết bất thường.
 
 ## 5. Bài nâng cao C: đo latency tự động
 
@@ -81,4 +85,15 @@ Trước: chỉ đọc `TTFB` từng service trong log terminal. Sau: mỗi lư�
 
 | Cấu hình chốt | Số lượt | Trung bình (s) | p90 (s) |
 | --- | ---: | ---: | ---: |
-| Gốc (`.env.example`), 2 phiên | 4 | 5,53 | 8,61 |
+| Gốc (`.env.example`), 3 phiên | 18 | 4,66 | 6,58 |
+
+Trung bình từng chặng ở cấu hình gốc (`voice-agent latency`):
+
+| Chặng | Giây |
+| --- | ---: |
+| LLM | 1,76 |
+| STT | 1,21 |
+| TTS | 0,72 |
+| Gom câu | 0,44 |
+| llm_tool_call | 0,20 |
+| Chờ im lặng VAD | 0,20 |

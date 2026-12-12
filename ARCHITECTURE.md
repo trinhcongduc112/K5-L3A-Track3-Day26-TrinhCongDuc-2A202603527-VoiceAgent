@@ -60,7 +60,7 @@ trong log). Mỗi cấu hình hỏi cùng ≥ 5 câu.
 
 | # | Thay đổi so với baseline | Latency TB (s) | Số lần bị cắt lời | Đúng / tổng | Nhận xét |
 | --- | --- | ---: | ---: | ---: | --- |
-| 0 | Baseline (`.env.example`) | TODO | TODO | TODO | TODO |
+| 0 | Baseline (`.env.example`) | 5,17 | 0 | 5 / 5 | 5 câu lấy từ 3 phiên; câu 4 không ngừng giữa chừng |
 | 1 | `VAD_STOP_SECS=0.6` | TODO | TODO | TODO | TODO |
 | 2 | `VAD_STOP_SECS=1.0` | TODO | TODO | TODO | TODO |
 | 3 | `LLM_MODEL=gpt-4.1` | TODO | TODO | TODO | TODO |
@@ -72,10 +72,10 @@ Kết luận cấu hình chốt và trade-off: TODO
 | Tình huống | Hành vi mong muốn | Đã kiểm tra? |
 | --- | --- | --- |
 | Câu hỏi ngoài tài liệu | Từ chối lịch sự, gợi ý chủ đề khác | Có: "Giá vàng hôm nay?" bị từ chối (phiên `43a024e9`) |
-| STT nghe sai / câu mơ hồ | Hỏi lại một câu ngắn | TODO |
-| Người dùng ngắt lời | Bot dừng phát, nghe câu mới; transcript ghi `interrupted=true` | TODO |
-| Provider lỗi 401/429/timeout | Khởi động báo lỗi nếu thiếu key; lỗi lúc chạy chỉ hiện ở log, chưa có câu thoại dự phòng | TODO |
-| Người dùng im lặng lâu | Bot chờ, không tự hỏi lại (chưa xử lý idle) | TODO |
+| STT nghe sai / câu mơ hồ | Hỏi lại một câu ngắn | Có, chưa đạt: nghe "Trẻ con" thành "Chị Quân", bot không hỏi lại (phiên `98af5ffe`) |
+| Người dùng ngắt lời | Bot dừng phát, nghe câu mới; transcript ghi `interrupted=true` | Có: bot dừng và trả lời câu mới về lệ phí (phiên `98af5ffe`) |
+| Provider lỗi 401/429/timeout | Khởi động báo lỗi nếu thiếu key; lỗi lúc chạy chỉ hiện ở log, chưa có câu thoại dự phòng | Chưa thử lỗi lúc chạy |
+| Người dùng im lặng lâu | Bot chờ, không tự hỏi lại (chưa xử lý idle) | Chưa thử riêng; code không có xử lý idle |
 
 ## 6. Reproducibility
 
