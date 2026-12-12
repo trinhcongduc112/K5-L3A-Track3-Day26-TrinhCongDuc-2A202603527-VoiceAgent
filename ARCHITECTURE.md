@@ -80,7 +80,7 @@ Kết luận cấu hình chốt và trade-off: TODO
 ## 6. Reproducibility
 
 - Python 3.12.3, `pipecat-ai` 1.18.0; model như bảng mục 2.
-- Máy đo: Intel Core i5-12500H (16 luồng), 15 GiB RAM, Linux. Mạng: TODO
+- Máy đo: Intel Core i5-12500H (16 luồng), 15 GiB RAM, Linux. Mạng: Wi-Fi.
 - Chạy: `voice-agent run`, mở <http://localhost:7860/client>.
 - Đổi cấu hình: `VAD_STOP_SECS=0.6 voice-agent run`.
 - Độ trễ: `voice-agent latency logs/transcript-<session>.jsonl`, tính từ lúc ngừng nói đến lúc bot
