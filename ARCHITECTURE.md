@@ -61,11 +61,14 @@ trong log). Mỗi cấu hình hỏi cùng ≥ 5 câu.
 | # | Thay đổi so với baseline | Latency TB (s) | Số lần bị cắt lời | Đúng / tổng | Nhận xét |
 | --- | --- | ---: | ---: | ---: | --- |
 | 0 | Baseline (`.env.example`) | 5,17 | 0 | 5 / 5 | 5 câu lấy từ 3 phiên; câu 2 hỏi sau khi sửa tài liệu; câu 4 không ngừng giữa chừng; số lần cắt lời đếm theo transcript |
-| 1 | `VAD_STOP_SECS=0.6` | TODO | TODO | TODO | TODO |
-| 2 | `VAD_STOP_SECS=1.0` | TODO | TODO | TODO | TODO |
-| 3 | `LLM_MODEL=gpt-4.1` | TODO | TODO | TODO | TODO |
+| 1 | `VAD_STOP_SECS=0.6` | chưa đo | chưa đo | chưa đo | Chưa thử |
+| 2 | `VAD_STOP_SECS=1.0` | chưa đo | chưa đo | chưa đo | Chưa thử |
+| 3 | `LLM_MODEL=gpt-4.1` | chưa đo | chưa đo | chưa đo | Chưa thử |
 
-Kết luận cấu hình chốt và trade-off: TODO
+Kết luận cấu hình chốt và trade-off: giữ cấu hình gốc. Mới đo được cấu hình gốc nên chưa so sánh
+được trade-off giữa các cấu hình. Theo số đo từng chặng (18 lượt), LLM (1,76 s) và STT (1,21 s)
+chiếm phần lớn độ trễ, còn chờ VAD chỉ 0,20 s. Dự đoán (chưa đo): tăng `VAD_STOP_SECS` sẽ cộng
+thêm độ trễ, đổi lại câu có thể ít bị cắt thành mảnh hơn.
 
 ## 5. Failure policy
 
