@@ -71,7 +71,7 @@ Kết luận cấu hình chốt và trade-off: TODO
 
 | Tình huống | Hành vi mong muốn | Đã kiểm tra? |
 | --- | --- | --- |
-| Câu hỏi ngoài tài liệu | Từ chối lịch sự, gợi ý chủ đề khác | TODO |
+| Câu hỏi ngoài tài liệu | Từ chối lịch sự, gợi ý chủ đề khác | Có: "Giá vàng hôm nay?" bị từ chối (phiên `43a024e9`) |
 | STT nghe sai / câu mơ hồ | Hỏi lại một câu ngắn | TODO |
 | Người dùng ngắt lời | Bot dừng phát, nghe câu mới; transcript ghi `interrupted=true` | TODO |
 | Provider lỗi 401/429/timeout | Khởi động báo lỗi nếu thiếu key; lỗi lúc chạy chỉ hiện ở log, chưa có câu thoại dự phòng | TODO |

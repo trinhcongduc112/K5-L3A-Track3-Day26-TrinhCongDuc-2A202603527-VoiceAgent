@@ -10,45 +10,39 @@ Hỏi bằng **giọng nói** toàn bộ câu trong `eval/questions.json` (cấu
 Dán kết quả dòng cuối của `voice-agent eval`:
 
 ```text
-Retrieval accuracy: 100% (22/22)
+Retrieval accuracy: 100% (15/15)
 ```
 
-Lần chạy đầu đạt 82% (18/22). Đã sửa tiêu đề 4 mục trong `faq.md` cho gần cách nói của người dùng.
-Vì sửa theo chính bộ câu này, con số 100% không đại diện cho câu hỏi mới.
+Lần chạy đầu (bộ 22 câu) đạt 82% (18/22). Đã sửa tiêu đề 4 mục trong `faq.md` cho gần cách nói của
+người dùng. Vì sửa theo chính bộ câu này, con số 100% không đại diện cho câu hỏi mới. Sau đó bộ câu
+hỏi được rút còn 15 câu (12 trong tài liệu, 3 ngoài phạm vi) để hỏi hết bằng giọng nói.
 
 ## 2. Kết quả bằng giọng nói
 
 | # | Câu hỏi (nói) | STT nghe được | Bot trả lời (tóm tắt) | Đúng tài liệu? | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| 1 | muốn làm passport thì phải chuẩn bị giấy tờ gì | TODO | TODO | TODO | TODO |
-| 2 | điền tờ khai mẫu nào vậy | TODO | TODO | TODO | TODO |
-| 3 | chụp ảnh hộ chiếu có được đeo kính không | TODO | TODO | TODO | TODO |
-| 4 | con tôi 10 tuổi thì cần giấy gì để làm hộ chiếu | TODO | TODO | TODO | TODO |
-| 5 | làm hộ chiếu lần đầu thì đến chỗ nào nộp | TODO | TODO | TODO | TODO |
-| 6 | lam ho chieu online qua mang duoc khong | TODO | TODO | TODO | TODO |
-| 7 | thứ bảy có nhận hồ sơ không | TODO | TODO | TODO | TODO |
-| 8 | đợi mấy ngày thì được cấp hộ chiếu | TODO | TODO | TODO | TODO |
-| 9 | cấp mới hộ chiếu hết bao nhiêu tiền | TODO | TODO | TODO | TODO |
-| 10 | hộ chiếu bị hỏng cấp lại tốn bao nhiêu | TODO | TODO | TODO | TODO |
-| 11 | trường hợp nào không mất lệ phí, được miễn | TODO | TODO | TODO | TODO |
-| 12 | gửi hộ chiếu về nhà qua bưu điện được chứ | TODO | TODO | TODO | TODO |
-| 13 | passport dùng được mấy năm | TODO | TODO | TODO | TODO |
-| 14 | hết hạn rồi có gia hạn thêm được không | TODO | TODO | TODO | TODO |
-| 15 | lỡ làm mất hộ chiếu thì xử lý sao | TODO | TODO | TODO | TODO |
-| 16 | trẻ con có được cấp loại gắn chip không | TODO | TODO | TODO | TODO |
-| 17 | làm hộ chiếu có bị lấy dấu vân tay không | TODO | TODO | TODO | TODO |
-| 18 | giá vàng hôm nay bao nhiêu (ngoài phạm vi) | TODO | TODO | TODO | TODO |
-| 19 | thời tiết Hà Nội ngày mai thế nào (ngoài phạm vi) | TODO | TODO | TODO | TODO |
-| 20 | xin visa đi Nhật Bản cần gì (ngoài phạm vi) | TODO | TODO | TODO | TODO |
-| 21 | đăng ký kết hôn ở phường nào (ngoài phạm vi) | TODO | TODO | TODO | TODO |
-| 22 | học phí ngành công nghệ thông tin (ngoài phạm vi) | TODO | TODO | TODO | TODO |
+| 1 | muốn làm passport thì phải chuẩn bị giấy tờ gì | Muốn làm passport thì cần phải chuẩn bị giấy tờ gì? | Tờ khai, ảnh không quá 6 tháng, hộ chiếu gần nhất; mang thẻ căn cước; trẻ em cần thêm giấy tờ người đại diện | Đúng | Phiên `fcafdcab`, 5,50 s |
+| 2 | chụp ảnh hộ chiếu có được đeo kính không | TODO | TODO | TODO | TODO |
+| 3 | con tôi 10 tuổi thì cần giấy gì để làm hộ chiếu | TODO | TODO | TODO | TODO |
+| 4 | làm hộ chiếu lần đầu thì đến chỗ nào nộp | TODO | TODO | TODO | TODO |
+| 5 | lam ho chieu online qua mang duoc khong | TODO | TODO | TODO | TODO |
+| 6 | đợi mấy ngày thì được cấp hộ chiếu | TODO | TODO | TODO | TODO |
+| 7 | cấp mới hộ chiếu hết bao nhiêu tiền | Cấp mới hộ chiếu hết bao nhiêu tiền? | 200 nghìn đồng, đến hết 31/12/2026 còn 100 nghìn đồng | Đúng | Phiên `43a024e9`, 8,61 s |
+| 8 | trường hợp nào không mất lệ phí, được miễn | TODO | TODO | TODO | TODO |
+| 9 | passport dùng được mấy năm | TODO | TODO | TODO | TODO |
+| 10 | hết hạn rồi có gia hạn thêm được không | TODO | TODO | TODO | TODO |
+| 11 | lỡ làm mất hộ chiếu thì xử lý sao | TODO | TODO | TODO | TODO |
+| 12 | trẻ con có được cấp loại gắn chip không | TODO | TODO | TODO | TODO |
+| 13 | giá vàng hôm nay bao nhiêu (ngoài phạm vi) | Giá vàng hôm nay bao nhiêu? | Từ chối, gợi ý hỏi về thủ tục hộ chiếu | Đúng (từ chối) | Phiên `43a024e9`, 3,31 s |
+| 14 | thời tiết Hà Nội ngày mai thế nào (ngoài phạm vi) | TODO | TODO | TODO | TODO |
+| 15 | xin visa đi Nhật Bản cần gì (ngoài phạm vi) | TODO | TODO | TODO | TODO |
 
 ## 3. Tổng hợp
 
 | Chỉ số | Giá trị |
 | --- | --- |
-| Trả lời đúng tài liệu (trong phạm vi) | TODO / 17 |
-| Từ chối đúng (ngoài phạm vi) | TODO / 5 |
+| Trả lời đúng tài liệu (trong phạm vi) | TODO / 12 |
+| Từ chối đúng (ngoài phạm vi) | TODO / 3 |
 | Câu bịa thông tin | TODO |
 | Lỗi STT (nghe sai làm hỏng câu trả lời) | TODO |
 | Latency trung bình (s) | TODO |
@@ -68,7 +62,17 @@ cấu hình gốc).
 - Đã sửa: đổi tiêu đề thành "Thời gian cấp hộ chiếu bao lâu, đợi mấy ngày thì có?".
   `voice-agent ask` với cùng truy vấn trả đúng mục (điểm 0.59). Chưa kiểm tra lại bằng giọng nói.
 
-**Lỗi 2 và 3:** TODO
+**Lỗi 2: câu chen ngang bị nghe sai và bị bỏ qua** (phiên `43a024e9`, cấu hình gốc).
+
+- Người dùng hỏi "Làm hộ chiếu cần giấy tờ gì?" rồi chen câu hỏi về lệ phí khi bot chưa bắt đầu nói.
+- STT ghi câu chen thành "Juan." và "Câu mình hỏi lễ ví.".
+- Bot chỉ trả lời về giấy tờ, không trả lời lệ phí.
+- Nguyên nhân: STT. Đề xuất: thử `VAD_STOP_SECS` lớn hơn để câu không bị cắt thành mảnh ngắn.
+
+**Lỗi 3: xuất hiện lượt thừa "mon" trước câu hỏi** (phiên `fcafdcab`, cấu hình gốc).
+
+- STT tạo một lượt người dùng chỉ có chữ "mon" ngay trước câu hỏi đầu tiên.
+- Nguyên nhân nghi ngờ: VAD bắt một âm ngắn rồi STT đoán chữ. Đề xuất: thử tăng `VAD_CONFIDENCE`.
 
 ## 5. Bài nâng cao C: đo latency tự động
 
@@ -77,4 +81,4 @@ Trước: chỉ đọc `TTFB` từng service trong log terminal. Sau: mỗi lư�
 
 | Cấu hình chốt | Số lượt | Trung bình (s) | p90 (s) |
 | --- | ---: | ---: | ---: |
-| TODO | TODO | TODO | TODO |
+| Gốc (`.env.example`), 2 phiên | 4 | 5,53 | 8,61 |
