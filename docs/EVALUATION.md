@@ -91,9 +91,11 @@ Trung bình từng chặng ở cấu hình gốc (`voice-agent latency`):
 
 | Chặng | Giây |
 | --- | ---: |
-| LLM | 1,76 |
+| LLM (token đầu) | 1,76 |
 | STT | 1,21 |
-| TTS | 0,72 |
-| Gom câu | 0,44 |
-| llm_tool_call | 0,20 |
+| TTS (âm thanh đầu) | 0,72 |
+| Gom câu trước khi đọc | 0,44 |
 | Chờ im lặng VAD | 0,20 |
+| LLM viết lệnh gọi tool | 0,20 |
+| Chờ xác định hết lượt | 0,11 |
+| Còn lại của pipeline | 0,02 |

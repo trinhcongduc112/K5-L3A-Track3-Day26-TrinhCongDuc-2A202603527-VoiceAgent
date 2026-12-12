@@ -60,7 +60,7 @@ trong log). Mỗi cấu hình hỏi cùng ≥ 5 câu.
 
 | # | Thay đổi so với baseline | Latency TB (s) | Số lần bị cắt lời | Đúng / tổng | Nhận xét |
 | --- | --- | ---: | ---: | ---: | --- |
-| 0 | Baseline (`.env.example`) | 5,17 | 0 | 5 / 5 | 5 câu lấy từ 3 phiên; câu 4 không ngừng giữa chừng |
+| 0 | Baseline (`.env.example`) | 5,17 | 0 | 5 / 5 | 5 câu lấy từ 3 phiên; câu 2 hỏi sau khi sửa tài liệu; câu 4 không ngừng giữa chừng; số lần cắt lời đếm theo transcript |
 | 1 | `VAD_STOP_SECS=0.6` | TODO | TODO | TODO | TODO |
 | 2 | `VAD_STOP_SECS=1.0` | TODO | TODO | TODO | TODO |
 | 3 | `LLM_MODEL=gpt-4.1` | TODO | TODO | TODO | TODO |
