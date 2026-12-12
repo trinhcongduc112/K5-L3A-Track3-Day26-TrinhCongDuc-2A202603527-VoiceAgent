@@ -99,3 +99,14 @@ Trung bình từng chặng ở cấu hình gốc (`voice-agent latency`):
 | LLM viết lệnh gọi tool | 0,20 |
 | Chờ xác định hết lượt | 0,11 |
 | Còn lại của pipeline | 0,02 |
+
+So sánh trước và sau, trên cùng 18 lượt ở cấu hình gốc:
+
+| Cách đo | Gồm những gì | Giây |
+| --- | --- | ---: |
+| Trước: chỉ tính ba service | STT + LLM + TTS | 3,69 |
+| Sau: đo cả lượt | Từ lúc ngừng nói đến lúc bot phát tiếng | 4,66 |
+
+Cách cũ thiếu 0,97 s (21% độ trễ người dùng cảm nhận): chờ VAD, xác định hết lượt, gọi tool, gom câu
+và phần còn lại của pipeline. Con số "trước" được tính từ các chặng của cùng phép đo, không phải từ
+một lần chạy riêng.
