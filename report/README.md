@@ -2,9 +2,9 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
-- Lớp (L3A / L3B):
-- Domain đã chọn:
+- Họ tên và MSSV: Trịnh Công Đức, 2A202603527
+- Lớp: L3A
+- Domain đã chọn: thủ tục cấp hộ chiếu phổ thông ở trong nước
 
 ## Video demo
 
@@ -17,6 +17,8 @@ Link video: <dán link Google Drive vào đây>
 
 | Công cụ | Dùng cho phần nào |
 | --- | --- |
-| | |
+| Claude Code (Claude, Anthropic) | Chọn domain; soạn `knowledge/faq.md` từ các nguồn ghi trong file; viết `eval/questions.json` |
+| Claude Code | Code đo latency (`src/voice_agent/latency.py`, `tests/test_latency.py`) |
+| Claude Code | Soạn phần mô tả trong `ARCHITECTURE.md` và khung `docs/EVALUATION.md` |
 
 Không dùng AI thì ghi "Không sử dụng".
