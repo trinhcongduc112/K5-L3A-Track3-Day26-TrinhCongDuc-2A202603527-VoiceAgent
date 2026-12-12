@@ -19,6 +19,6 @@ Link video: <dán link Google Drive vào đây>
 | --- | --- |
 | Claude Code (Claude, Anthropic) | Chọn domain; soạn `knowledge/faq.md` từ các nguồn ghi trong file; viết `eval/questions.json` |
 | Claude Code | Code đo latency (`src/voice_agent/latency.py`, `tests/test_latency.py`) |
-| Claude Code | Soạn phần mô tả trong `ARCHITECTURE.md` và khung `docs/EVALUATION.md` |
+| Claude Code | Soạn phần mô tả trong `ARCHITECTURE.md` và khung `docs/EVALUATION.md`; viết phân tích lỗi 1 từ log |
 
 Không dùng AI thì ghi "Không sử dụng".

@@ -55,8 +55,20 @@ Vì sửa theo chính bộ câu này, con số 100% không đại diện cho câ
 
 ## 4. Phân tích lỗi
 
-TODO: 3 lỗi đáng chú ý nhất, nguyên nhân (STT / retrieval / prompt / TTS) và cách đã sửa
-hoặc đề xuất sửa.
+**Lỗi 1: hỏi thời gian cấp hộ chiếu, bot báo chưa có thông tin** (phiên giọng nói `fcafdcab`,
+cấu hình gốc).
+
+- STT nghe: "Đợi mấy ngày thì cấp được hộ chiếu?"
+- LLM gọi tool với truy vấn "thời gian cấp hộ chiếu phổ thông"; tool chỉ trả về mục thời hạn hộ
+  chiếu (điểm 0.405).
+- Bot trả lời: "Xin lỗi, mình chưa có thông tin về thời gian cấp hộ chiếu trong tài liệu."
+- Nguyên nhân: retrieval. Tiêu đề mục đúng không có cụm "thời gian cấp", trong khi mục thời hạn
+  trùng nhiều từ hơn. Eval offline không phát hiện vì chỉ thử câu người dùng nói, không thử truy
+  vấn do LLM viết lại.
+- Đã sửa: đổi tiêu đề thành "Thời gian cấp hộ chiếu bao lâu, đợi mấy ngày thì có?".
+  `voice-agent ask` với cùng truy vấn trả đúng mục (điểm 0.59). Chưa kiểm tra lại bằng giọng nói.
+
+**Lỗi 2 và 3:** TODO
 
 ## 5. Bài nâng cao C: đo latency tự động
 

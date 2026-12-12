@@ -6,7 +6,7 @@
   {"question": "làm hộ chiếu lần đầu thì đến chỗ nào nộp", "expect": "Nộp hồ sơ làm hộ chiếu ở đâu?"},
   {"question": "lam ho chieu online qua mang duoc khong", "expect": "Có làm hộ chiếu trực tuyến qua mạng được không?"},
   {"question": "thứ bảy có nhận hồ sơ không", "expect": "Cơ quan nhận hồ sơ vào thứ mấy trong tuần?"},
-  {"question": "đợi mấy ngày thì được cấp hộ chiếu", "expect": "Đợi bao lâu, mấy ngày thì có hộ chiếu?"},
+  {"question": "đợi mấy ngày thì được cấp hộ chiếu", "expect": "Thời gian cấp hộ chiếu bao lâu, đợi mấy ngày thì có?"},
   {"question": "cấp mới hộ chiếu hết bao nhiêu tiền", "expect": "Lệ phí làm hộ chiếu cấp mới là bao nhiêu tiền?"},
   {"question": "hộ chiếu bị hỏng cấp lại tốn bao nhiêu", "expect": "Lệ phí cấp lại hộ chiếu do bị mất hoặc hỏng là bao nhiêu?"},
   {"question": "trường hợp nào không mất lệ phí, được miễn", "expect": "Khi nào được miễn lệ phí hộ chiếu?"},

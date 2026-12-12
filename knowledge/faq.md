@@ -35,8 +35,8 @@ Người đã từng được cấp hộ chiếu có thể nộp hồ sơ tại 
 ## Cơ quan nhận hồ sơ vào thứ mấy trong tuần?
 Cơ quan xuất nhập cảnh thường nhận hồ sơ từ thứ hai đến thứ sáu, một số nơi nhận thêm thứ bảy. Ngày lễ và Tết không làm việc. Bạn nên xem lịch của Công an tỉnh mình.
 
-## Đợi bao lâu, mấy ngày thì có hộ chiếu?
-Thời hạn giải quyết không quá 8 ngày làm việc, tính từ khi cơ quan nhận đủ hồ sơ và bạn đã nộp lệ phí.
+## Thời gian cấp hộ chiếu bao lâu, đợi mấy ngày thì có?
+Thời gian cấp hộ chiếu không quá 8 ngày làm việc, tính từ khi cơ quan nhận đủ hồ sơ và bạn đã nộp lệ phí.
 
 ## Lệ phí làm hộ chiếu cấp mới là bao nhiêu tiền?
 Mức thu gốc khi cấp mới là 200 nghìn đồng. Đến hết ngày 31/12/2026 được giảm còn 100 nghìn đồng.
